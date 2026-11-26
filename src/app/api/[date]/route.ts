@@ -1,5 +1,4 @@
 import { NextRequest } from "next/server";
-import { Temporal } from "temporal-polyfill";
 import { z } from "zod";
 
 import checkDateHoliday from "@/checkDateHoliday";
